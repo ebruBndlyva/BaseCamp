@@ -1,0 +1,43 @@
+<div class="pc">
+  <div class="pc__header">
+    <div class="pc__header-left">
+      <span class="pc__title"><%=project.name%></span>
+
+      <span class="pc__email">
+        <i class="fa-solid fa-envelope pc__email-icon"></i>
+         <%= project.creator.email%>
+      </span>
+    </div>
+
+  <a href="/projects/edit/<%= project.id %>" class="pc__settings-btn">
+  <i class="fa-solid fa-gear"></i>
+</a>
+
+  </div>
+
+  <div class="pc__content">
+    <p class="pc__description"><%=project.description%></p>
+
+    <div class="pc__actions">
+      <div class="pc__icon-group">
+        <div class="pc_icons">
+          <i class="fa-solid fa-users"></i>
+        </div>
+
+        <button class="pc__icon-btn">   <%= project.members.length%></button>
+
+        <div class="pc_icons">
+          <i class="fa-regular fa-comment"></i>
+        </div>
+
+        <button class="pc__icon-btn">2</button>
+      </div>
+
+      <button class="pc__delete-btn" data-id="<%= project.id%>">
+        <i class="fa-solid fa-trash"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+

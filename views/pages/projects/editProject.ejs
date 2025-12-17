@@ -1,0 +1,70 @@
+<div class="edit-project-wrapper">
+  <form
+    class="main-content"
+    data-id="<%= project.id %>"
+    action="/projects/edit/<%= project.id %>"
+  >
+    <div class="header-content">
+      <h1 class="page-title">Edit Project</h1>
+      <p class="created-by"><%=project.creator.email%></p>
+    </div>
+
+    <div class="form-section">
+      <label class="form-label">Name</label>
+      <div class="input-group">
+        <input
+          name="name"
+          type="text"
+          id="edit-name"
+          class="form-input"
+          placeholder="Enter project name"
+          value="<%= project.name %>"
+        />
+        <button class="btn btn-secondary">Update Name</button>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <label class="form-label">Description</label>
+      <div class="input-group">
+        <textarea
+          name="description"
+          class="form-textarea"
+          placeholder="Enter project description"
+          rows="4"
+        >
+ <%= project.description %></textarea
+        >
+        <button class="btn btn-secondary">Update Description</button>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <label class="form-label">Add Member (email)</label>
+      <div class="member-input-group">
+        <input
+          type="email"
+          id="edit-email"
+          class="form-input"
+          placeholder="Enter member email"
+        />
+        <div class="member-controls">
+          <label class="admin-toggle">
+            <input type="checkbox" class="checkbox-input" />
+            <span class="admin-label">Admin</span>
+          </label>
+          <button class="btn btn-add" type="submit">+</button>
+        </div>
+      </div>
+    </div>
+  </form>
+
+  <div class="action-sidebar">
+    <button class="btn btn-primary">Project Overview</button>
+    <button class="btn btn-danger edit-delete-btn" data-id="<%=project.id%>">
+      Delete Project
+    </button>
+  </div>
+</div>
+
+<script src="/js/editProject.js"></script>

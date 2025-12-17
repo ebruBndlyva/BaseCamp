@@ -1,0 +1,119 @@
+.alert {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  top: 20px;
+  right: 20px;
+  background-color: #f6ffed;
+  border: 1px solid #b7eb8f;
+  color: black;
+  padding: 15px 10px;
+  border-radius: 8px;
+  min-width: 250px;
+  z-index: 9999;
+}
+.alert i {
+  color: #a9d885;
+}
+
+.hidden {
+  display: none;
+}
+
+.custom-alert {
+  position: fixed;
+  top: 100px;
+  right: -120px;
+  width: 400px;
+  max-width: 90%;
+  background-color: #e6f7ff; 
+  border: 1px solid #91d5ff;
+  border-radius: 8px;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  color: #0050b3;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  transition: opacity 0.3s ease;
+  padding: 20px;
+}
+
+.custom-alert.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.custom-alert .alert-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.custom-alert .text-area {
+  flex-grow: 1;
+  margin-right: 20px;
+}
+
+.custom-alert h4 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.custom-alert p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.custom-alert .buttons-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.custom-alert .btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  user-select: none;
+  transition: background-color 0.25s ease;
+  min-width: 90px;
+}
+
+.custom-alert .btn.accept {
+  background-color: #1890ff;
+  color: white;
+}
+
+.custom-alert .btn.accept:hover {
+  background-color: #40a9ff;
+}
+
+.custom-alert .btn.decline {
+  background-color: #fff1f0;
+  color: #cf1322;
+  border: 1px solid #ffa39e;
+}
+
+.custom-alert .btn.decline:hover {
+  background-color: #ffa39e;
+  color: white;
+}
+
+.custom-alert .close-btn {
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1890ff;
+  align-self: flex-start;
+  user-select: none;
+  margin-left: 10px;
+}
+.custom-alert .close-btn:hover {
+  color: #0050b3;
+}

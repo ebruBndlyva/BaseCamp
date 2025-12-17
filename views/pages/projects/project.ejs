@@ -1,0 +1,19 @@
+<section id="allprojects">
+  <h1>Projects</h1>
+  <div class="sortprojects">
+    <div class="allb">
+      <button id="all-btn"><i class="fas fa-compass"></i> All projects</button>
+      <button id="crt-btn"><i class="fas fa-pen"></i>Created by me</button>
+      <button id="shr-btn">
+        <i class="far fa-user-group"></i>Shared with me
+      </button>
+    </div>
+    <div class="project-cards">
+      <% projects.forEach(project=>{%> <%-
+      include("../../partials/projectCard",{project}) %>
+	   <%}) %>
+    </div>
+  </div>
+</section>
+
+<script src="/js/projects.js"></script>
